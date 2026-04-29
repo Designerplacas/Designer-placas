@@ -1,0 +1,81 @@
+```html id=index-html
+!DOCTYPE html
+html lang=pt-br
+head
+meta charset=UTF-8
+meta name=viewport content=width=device-width, initial-scale=1.0
+titleDesigner Placastitle
+
+link rel=stylesheet href=cssstyle.css
+head
+
+body
+
+header
+    Designer Placas
+header
+
+section class=hero
+    h1Sua empresa precisa ser vista para venderh1
+    pFachadas, LED Neon e comunicação visual que atraem clientes todos os diasp
+
+    a class=btn href=httpswa.me5562991749566text=Olá,%20vim%20pelo%20site%20e%20quero%20um%20orçamento%20para%20minha%20empresa target=_blank
+        Solicitar Orçamento
+    a
+section
+
+section
+    h2Nossos Serviçosh2
+
+    div class=services
+
+        div class=card
+            h3Fachadas Comerciaish3
+            a class=btn href=httpswa.me5562991749566text=Quero orçamento de fachadaOrçara
+        div
+
+        div class=card
+            h3LED Neonh3
+            a class=btn href=httpswa.me5562991749566text=Quero orçamento de LED NeonOrçara
+        div
+
+        div class=card
+            h3Logos em Acrílicoh3
+            a class=btn href=httpswa.me5562991749566text=Quero orçamento de logo em acrílicoOrçara
+        div
+
+        div class=card
+            h3Placas Pixh3
+            a class=btn href=httpswa.me5562991749566text=Quero orçamento de placa pixOrçara
+        div
+
+    div
+section
+
+section
+    h2Trabalhos Realizadosh2
+
+    div class=portfolio
+        img src=imagesimg1.jpg
+        img src=imagesimg2.jpg
+        img src=imagesimg3.jpg
+        img src=imagesimg4.jpg
+        img src=imagesimg5.jpg
+        img src=imagesimg6.jpg
+        img src=imagesimg7.jpg
+        img src=imagesimg8.jpg
+    div
+section
+
+section class=cta
+    h2Quer mais clientesh2
+    a class=btn href=httpswa.me5562991749566text=Quero orçamentoFalar no WhatsAppa
+section
+
+footer
+    © 2026 Designer Placas
+footer
+
+body
+html
+```
